@@ -1,3 +1,10 @@
 import numpy as np
-arr4 = np.eye(3,dtype = int)
-print(arr4)
+
+arr1 = np.zeros((3,4),dtype=int)
+print(arr1)
+
+arr2 = np.ones((4,5),dtype=float)
+print(arr2)
+
+arr3 = np.full((4,5),7)
+print(arr3)
